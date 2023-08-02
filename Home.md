@@ -4,9 +4,3 @@ AIP (Attacker IP Prioritizer) is a framework developed at the Stratosphere Labor
 
 * [Build Docker Image from Source](https://github.com/stratosphereips/AIP/wiki/Build-Docker-Image-from-Source)
 * [Run AIP through Docker](https://github.com/stratosphereips/AIP/wiki/Run-AIP-through-Docker)
-
-## Models
-
-* [Prioritizers Models]()
-* [Alpha Models]()
-* [Random Forest Model]()
