@@ -1,0 +1,1 @@
+ The Random Forest model is trained with the data of the previous days. It tries to predict which IPs will be active in the next 24 hours.
